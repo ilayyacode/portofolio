@@ -3,7 +3,7 @@
   --bg:#FBF9ED; --wash:#F3EFD8; --ink:#025054; --muted:#4F6F70; --line:#DAD6BC;
   --accent:#025054; --accent-soft:#FAD2E1; --pop:#EBC75C; --hot:#D81A67; --on-accent:#FBF9ED;
   --font-display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
-  --font-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-body:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
   box-sizing:border-box; padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#052E31; --wash:#0A3A3E; --ink:#FBF9ED; --muted:#A9C2BF; --line:#1D5559; --accent:#D0D996; --accent-soft:#0F4A4E; --pop:#EBC75C; --hot:#FF6FA5; --on-accent:#052E31}}
